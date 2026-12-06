@@ -24,7 +24,7 @@ Early access. The first packaged version. 1.0.0 is kept for when unattended.co.n
 - Guided setup in fifteen layers: `npm run setup`, `setup/START.md` and the `/setup` page.
 
 - Two editions from one commit: `npm run kit:build` writes the free core and the paid kit, each with a checksum, and fails if a paid file is in the free one. Each edition passes its own checks.
-- The free core is under the MIT licence. The paid kit's licence is still a draft, so the paid kit is not for sale yet.
+- The free core is under the MIT licence. The paid kit has its own licence, in its `LICENCE.md`.
 - An upgrade zip for a free shop whose owner buys the paid kit: it adds the paid files and leaves the owner's own files as they are. `npm run setup` says so when the upgrade and the free core are not from the same build.
 
 Not yet included: an upgrade command, alerts when a job fails.

@@ -1,6 +1,6 @@
 # The Unattended Kit
 
-**Version 0.9.0. Early access.** The paid kit is not for sale yet: the licence in its `LICENCE.md` is a draft that no lawyer has read. The free core is under the MIT licence. Read "What this is and isn't" before relying on either.
+**Version 0.9.0. Early access.** The paid kit has its own licence, in its `LICENCE.md`. The free core is under the MIT licence. Read "What this is and isn't" before relying on either.
 
 This page describes the paid kit. The free core is the same shop with some parts left out, and its `LICENCE.md` is the MIT licence: "The free core and the paid kit" below says which parts. Where this page names one of them, it comes with the paid kit.
 
@@ -18,7 +18,6 @@ The kit is a small online shop and the set of narrow, scheduled jobs that run it
 
 **What it isn't.** Read this before relying on it.
 
-- **The paid kit is not for sale yet.** The licence in its `LICENCE.md` is a draft that no lawyer has read.
 - **Never run against a real service.** Stripe, Printful, Resend and GitLab are exercised only by tests with stand-in replies. The four agent jobs have been exported but never run.
 - **Setup is guided, and untried by an outsider.** Open this folder in Claude Code or Codex and say "set up my shop": it follows `setup/START.md`. `npm run setup` shows the fifteen layers (fourteen in the free core) and which are done, and while `npm run dev` is running the same list is at `/setup` on your own machine. It has not yet been run start to finish by someone outside the shop it came from. There is no command that updates a shop to a later version of the kit yet.
 - **The print-on-demand pack is a preview.** It is here because the kit is built from the working shop, and that shop prints tees to order through Printful. It has not handled a real order. It creates draft orders only and has no step that confirms or pays for one. Without `PRINTFUL_API_TOKEN` it does nothing. Leave it switched on in `harness/harness.config.json`: two tests and the job list on `/kit` expect its job file to be there.
