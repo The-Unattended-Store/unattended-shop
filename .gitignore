@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.vercel/
+.env*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+test-results/
+playwright-report/
+.claude/*
+!.claude/launch.json
+
+# Harness working files (a checkout of the private ops branch, exported adapter files)
+.harness/
+
+# Built editions (npm run kit:build). Kept out of the repository.
+dist/

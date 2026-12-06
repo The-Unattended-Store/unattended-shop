@@ -1,0 +1,47 @@
+{
+  "note": "The only things the setup conductor may set up in the owner's own accounts, and the only commands it may use for each. Each needs the owner's own yes first, recorded by them with 'npm run setup -- allow <thing>'. Names in angle brackets are filled in from shop.config.json or from the owner's answer; nothing else in a command may change. 'checked' is the date the commands were last checked against each tool's own documentation: null means they have not been, and the conductor must show the owner the command and the tool's help for it before running one.",
+  "checked": null,
+  "things": {
+    "repository": {
+      "layer": "hosting",
+      "ask": "Do you want me to create a private repository for this shop in your account and put the code in it?",
+      "creates": "One private repository in your code host account, holding this folder. Nothing in it is public.",
+      "tool": "gh (GitHub) or glab (GitLab), signed in by you",
+      "commands": [
+        "git init",
+        "git add -A",
+        "git commit -m <message>",
+        "gh repo create <name> --private --source . --remote origin",
+        "glab repo create <name> --private",
+        "git push -u origin <branch>"
+      ],
+      "leaves to you": "Protecting the main branch so that only you can merge to it. Check this yourself in the code host's settings."
+    },
+    "host": {
+      "layer": "hosting",
+      "ask": "Do you want me to connect this folder to a project in your hosting account and make a preview deployment?",
+      "creates": "One project in your hosting account, and preview deployments of it. A preview is not the live site and search engines are told to stay out.",
+      "tool": "vercel, signed in by you",
+      "commands": ["vercel link", "vercel git connect", "vercel deploy"],
+      "leaves to you": "Entering settings and keys at the host, pointing the domain, and every production deployment."
+    },
+    "database": {
+      "layer": "records",
+      "ask": "Do you want me to create the shop's tables in your database project?",
+      "creates": "The tables in supabase/migrations/, in the project you have already created. No rows are read or written.",
+      "tool": "supabase, signed in by you",
+      "commands": ["supabase link --project-ref <ref>", "supabase db push"],
+      "leaves to you": "Creating the project and choosing its region, and typing its key."
+    },
+    "webhooks": {
+      "layer": "checkout",
+      "ask": "Do you want me to register this shop's payment webhook in your Stripe account, in test mode?",
+      "creates": "One test-mode webhook endpoint in your Stripe account, pointing at <site>/api/stripe/webhook.",
+      "tool": "stripe, signed in by you, in test mode",
+      "commands": [
+        "stripe webhook_endpoints create --url <site>/api/stripe/webhook --enabled-events checkout.session.completed"
+      ],
+      "leaves to you": "Typing the webhook's signing secret (npm run setup -- key STRIPE_WEBHOOK_SECRET), and the live webhook at going live."
+    }
+  }
+}

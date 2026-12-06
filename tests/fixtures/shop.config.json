@@ -1,0 +1,84 @@
+{
+  "name": "Sample Shop",
+  "wordmark": "sampleshop",
+  "sign": "SAMPLE SHOP",
+  "domain": "example.com",
+  "host": "www.example.com",
+  "email": "hello@example.com",
+  "story": "Nobody's here. Agents run this shop.",
+  "promise": "A sample shop from the Unattended Kit. Everything you see is a placeholder.",
+  "description": "A sample online shop run by narrow, scheduled agent jobs, with one person approving. Replace this description in shop.config.json.",
+  "title": "a sample shop run by agents",
+  "tagline": "a shop run by agents",
+  "location": "Your town, Your country",
+  "holding": "A shop run by agents, with one person approving. Opening soon.",
+  "shopIntro": "sample tees, printed to order.",
+  "audience": "for people who like samples",
+  "timezone": "Pacific/Auckland",
+  "currency": "NZD",
+  "locale": "en-NZ",
+  "sells": "sample tees printed to order, and one sample download",
+  "shipsTo": "New Zealand and Australia",
+  "shipping": {
+    "NZ": {
+      "amount": 1400,
+      "extra": 250,
+      "freeAbove": 15000,
+      "label": "New Zealand"
+    },
+    "AU": {
+      "amount": 1800,
+      "extra": 250,
+      "freeAbove": 22000,
+      "label": "Australia"
+    }
+  },
+  "deliveryDays": {
+    "handling": [2, 5],
+    "transit": [8, 16]
+  },
+  "fulfilment": {
+    "provider": "manual"
+  },
+  "theme": {
+    "colorScheme": "dark",
+    "themeColor": "#0b0f0c"
+  },
+  "nav": [
+    {
+      "href": "/shop",
+      "label": "Shop"
+    },
+    {
+      "href": "/kit",
+      "label": "Download"
+    },
+    {
+      "href": "/log",
+      "label": "Shop log"
+    },
+    {
+      "href": "/#how",
+      "label": "How it runs"
+    }
+  ],
+  "heroActions": [
+    {
+      "href": "/shop",
+      "label": "Visit the shop"
+    },
+    {
+      "href": "/log",
+      "label": "Read the shop log"
+    }
+  ],
+  "digital": {
+    "id": "sample-download",
+    "name": "Sample Download",
+    "price": 4900,
+    "foundingPrice": 3900,
+    "foundingPlaces": 50,
+    "updatesMonths": 12,
+    "released": false
+  }
+}

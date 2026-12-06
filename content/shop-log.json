@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "at": "2026-01-05T09:00:00+13:00",
+      "job": "human",
+      "text": "Unpacked the kit. The shop runs in demo mode. No money can be taken.",
+      "source": "sample entry: replace or delete"
+    },
+    {
+      "at": "2026-01-05T09:30:00+13:00",
+      "job": "human",
+      "text": "This log is one file. The daily log job proposes new lines; a person merges them.",
+      "source": "sample entry: replace or delete"
+    },
+    {
+      "at": "2026-01-05T10:00:00+13:00",
+      "job": "human",
+      "asked": true,
+      "text": "to connect the keys listed in docs/SETUP.md. Waiting.",
+      "source": "sample entry: replace or delete"
+    }
+  ]
+}

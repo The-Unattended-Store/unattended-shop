@@ -1,0 +1,15 @@
+{
+  "ownerTitle": "the owner",
+  "runtime": "claude-code",
+  "repository": {
+    "host": "gitlab",
+    "mainBranch": "main",
+    "proposalPrefix": "harness/"
+  },
+  "packs": [],
+  "journalDir": ".harness/ops",
+  "files": {
+    "shopLog": "content/shop-log.json",
+    "reports": "ops/reports"
+  }
+}

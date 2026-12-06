@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Placeholder picture: Sample Four">
+  <rect width="1200" height="1500" fill="#101412"/>
+  <rect x="150" y="260" width="900" height="980" rx="48" fill="#f3ede4"/>
+  <text x="600" y="730" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="84" font-weight="700" fill="#191919">SAMPLE FOUR</text>
+  <text x="600" y="820" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="40" fill="#191919">replace this picture</text>
+</svg>
